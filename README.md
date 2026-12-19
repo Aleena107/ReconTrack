@@ -26,7 +26,7 @@ Fund names and NAVs come from AMFI's public NAV report. The transactions and the
 
 ## Dashboard
 
-![Dashboard](screenshots/dashboard.png)
+![Dashboard](screenshot/Dashboard.png)
 
 ## Project structure
 
